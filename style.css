@@ -1,0 +1,50 @@
+/* This changes the entire page background color */
+body {
+  background-color: #f0f8ff;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  padding: 20px;
+}
+
+/* This styles the main heading */
+h1 {
+  color: darkblue;
+  text-align: center;
+}
+
+/* This styles subheadings */
+h2, h3 {
+  color: #333333;
+  font-style: italic;
+}
+
+/* This styles all paragraphs */
+p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #555555;
+}
+
+/* This styles your navigation links */
+nav a {
+  text-decoration: none;
+  color: white;
+  background-color: navy;
+  padding: 5px 10px;
+  margin: 0 5px;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  background-color: darkred;
+}
+header, footer {
+  background-color: #eeeeee;
+  padding: 10px;
+  text-align: center;
+}
+
+main {
+  margin: 20px auto;
+  width: 80%;
+}

@@ -1,0 +1,138 @@
+<header>
+  <img src="C:\Users\Miami\OneDrive - Neumann University\Desktop\5a1c68be-8911-4787-aad5-f1c772eb3352.png" alt="Our Logo" width="100%">
+  <h1>My Business</h1>
+</header>
+  <head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <title>[Hamilton Landscaping]</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <link rel="stylesheet" href="style.css">
+    <h1>Welcome to [Hamilton Landscaping]</h1>
+    <p>[We are here for all your landscaping needs. Place your appointment today!]</p>
+
+    <h2>Our Services</h2>
+    <link rel="stylesheet" href="style.css">
+    <ul>
+      <li>[Weed-Wacking]</li>
+      <li>[Lawn-Mowing]</li>
+      <li>[Tree Removal]</li>
+    </ul>
+<link rel="stylesheet" href="style.css">
+    <p>Learn more at our <a href="about.html">About Us</a> page.</p>
+    <img src="images/placeholder.jpg" alt="[Short description of image]">
+  </body>
+</html>
+ <link rel="stylesheet" href="style.css">
+ <main>
+  <h2>Watch Our Story</h2>
+  <iframe width="560" height="315" 
+    src="https://www.youtube.com/shorts/3Bn8wUsHjXk" 
+    title="YouTube video player" 
+    frameborder="0" 
+    allowfullscreen>
+  </iframe>
+</main>
+<!-- Full contact/order form -->
+<form action="#" method="post">
+  <h2>Contact / Order Form</h2>
+
+  <!-- Name field -->
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="name" placeholder="Full Name" required>
+  <br><br>
+
+  <!-- Email field -->
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" placeholder="example@email.com" required>
+  <br><br>
+
+  <!-- Password field -->
+  <label for="password">Password:</label>
+  <input type="password" id="password" name="password" placeholder="Create a password">
+  <br><br>
+
+  <!-- Radio buttons -->
+  <p>Choose your plan:</p>
+  <input type="radio" id="basic" name="plan" value="Basic">
+  <label for="basic">Basic</label>
+  <input type="radio" id="pro" name="plan" value="Pro">
+  <label for="pro">Pro</label>
+  <input type="radio" id="enterprise" name="plan" value="Enterprise">
+  <label for="enterprise">Enterprise</label>
+  <br><br>
+
+  <!-- Checkboxes -->
+  <p>Select extras:</p>
+  <input type="checkbox" id="newsletter" name="extras" value="Newsletter">
+  <label for="newsletter">Newsletter</label>
+  <input type="checkbox" id="updates" name="extras" value="Updates">
+  <label for="updates">Updates</label>
+  <br><br>
+
+  <!-- Dropdown -->
+  <label for="country">Country:</label>
+  <select id="country" name="country">
+    <option value="us">United States</option>
+    <option value="uk">United Kingdom</option>
+    <option value="ca">Canada</option>
+    <option value="other">Other</option>
+  </select>
+  <br><br>
+
+  <!-- Submit -->
+  <button type="submit">Submit</button>
+  <label for="name">Full Name:</label>
+<input type="text" id="name" name="name" placeholder="Enter your full name" required>
+<br><br>
+
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" placeholder="example@email.com" required>
+<br><br>
+
+<label for="phone">Phone:</label>
+<input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10 digits only" required>
+<br><br>
+
+<label for="password">Password:</label>
+<input type="password" id="password" name="password" minlength="6" placeholder="At least 6 characters" require
+</form>
+<script>
+  // Access the first form on the page
+  const form = document.querySelector("form");
+
+  // Add a listener that runs when the form is submitted
+  form.addEventListener("submit", function(event) {
+    const email = document.getElementById("email").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+
+    // Check that email includes @ and .
+    if (!email.includes("@") || !email.includes(".")) {
+      alert("Please enter a valid email address (must contain '@' and a domain).");
+      event.preventDefault(); // Stop form submission
+      return;
+    }
+
+    // Check that phone has exactly 10 digits and is numeric
+    if (phone.length !== 10 || isNaN(phone)) {
+      alert("Phone number must be exactly 10 digits and contain only numbers.");
+      event.preventDefault();
+      return;
+    }
+
+    // Optional success message
+    // alert("Form submitted successfully!");
+  });
+  <!-- ===== Google Sheets Embedded Table ===== -->
+<h2>Our Menu & Prices</h2>
+
+<iframe 
+  src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRODDHIoeuZ5JYfJ_2UXMMH7ZF8rIQqVhzEFGA2CRXa3JBCHDAU2Cj4HZBBrDa_Q2kxkLV270EhA1iv/pubhtml"
+  width="100%"
+  height="500"
+  style="border:0; border-radius:8px;"
+  title="Google Sheets Data">
+</iframe>
+</script>
